@@ -18,6 +18,17 @@ FILES_TO_REMOVE = [
 ]
 
 
+# Windows-specific input function to handle console input correctly when running the script
+# from curl directly
+def win_input(prompt=""):
+    print(prompt, end="", flush=True)
+    with open("CON", "r") as console:
+        return console.readline().strip()
+
+
+input = win_input
+
+
 def download_github_repo(
     owner: str, repo: str, branch: str = "main", dest_dir: str = "."
 ):
