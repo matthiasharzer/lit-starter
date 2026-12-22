@@ -1,10 +1,10 @@
 {
-	"liveServer.settings.port": 5500,
-	"liveServer.settings.proxy": {
-		"enable": true,
-		"baseUri": "/api",
-		"proxyUri": "http://localhost:4000/api"
-	},
-	"liveServer.settings.root": "/public",
-	"liveServer.settings.file": "index.html"
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.proxy": {
+    "enable": true,
+    "baseUri": "/api",
+    "proxyUri": "http://localhost:4000/api"
+  },
+  "liveServer.settings.root": "/public",
+  "liveServer.settings.file": "index.html"
 }

@@ -1,87 +1,72 @@
 {
-	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-	"vcs": {
-		"enabled": true,
-		"clientKind": "git",
-		"useIgnoreFile": true,
-		"root": "../../../.."
-	},
-	"files": {
-		"ignoreUnknown": true,
-		"includes": [
-			"**",
-			"!public/dist"
-		]
-	},
-	"formatter": {
-		"enabled": true,
-		"indentStyle": "tab",
-		"lineWidth": 100
-	},
-	"linter": {
-		"enabled": true,
-		"rules": {
-			"preset": "recommended",
-			"correctness": {
-				"noUnusedImports": "error",
-				"noUnusedVariables": "error",
-				"useImportExtensions": "error"
-			},
-			"a11y": "off",
-			"style": {
-				"useImportType": "error",
-				"useConst": "error"
-			},
-			"suspicious": {
-				"noExplicitAny": "warn",
-				"noConsole": {
-					"level": "warn",
-					"options": {
-						"allow": [
-							"warn",
-							"error"
-						]
-					}
-				}
-			}
-		}
-	},
-	"javascript": {
-		"parser": {
-			"unsafeParameterDecoratorsEnabled": true
-		},
-		"formatter": {
-			"arrowParentheses": "asNeeded",
-			"quoteStyle": "single"
-		}
-	},
-	"json": {
-		"formatter": {
-			"indentStyle": "space"
-		}
-	},
-	"overrides": [
-		{
-			"includes": [
-				"**/*.test.{js,ts}",
-				"**/*.spec.{js,ts}"
-			],
-			"javascript": {
-				"globals": [
-					"setup",
-					"suite",
-					"suiteSetup",
-					"teardown",
-					"test"
-				]
-			}
-		}
-	],
-	"assist": {
-		"actions": {
-			"source": {
-				"organizeImports": "on"
-			}
-		}
-	}
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true,
+    "root": "."
+  },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": ["**", "!public/dist"]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "tab",
+    "lineWidth": 100
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "correctness": {
+        "noUnusedImports": "error",
+        "noUnusedVariables": "error",
+        "useImportExtensions": "error"
+      },
+      "a11y": "off",
+      "style": {
+        "useImportType": "error",
+        "useConst": "error"
+      },
+      "suspicious": {
+        "noExplicitAny": "warn",
+        "noConsole": {
+          "level": "warn",
+          "options": {
+            "allow": ["warn", "error"]
+          }
+        }
+      }
+    }
+  },
+  "javascript": {
+    "parser": {
+      "unsafeParameterDecoratorsEnabled": true
+    },
+    "formatter": {
+      "arrowParentheses": "asNeeded",
+      "quoteStyle": "single"
+    }
+  },
+  "json": {
+    "formatter": {
+      "indentStyle": "space"
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["**/*.test.{js,ts}", "**/*.spec.{js,ts}"],
+      "javascript": {
+        "globals": ["setup", "suite", "suiteSetup", "teardown", "test"]
+      }
+    }
+  ],
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  }
 }

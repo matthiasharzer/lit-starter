@@ -26,7 +26,8 @@ def win_input(prompt=""):
         return console.readline().strip()
 
 
-input = win_input
+if os.name == "nt":
+    input = win_input
 
 
 def download_github_repo(
