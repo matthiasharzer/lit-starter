@@ -39,15 +39,6 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
-.video-container {
-	padding: 0.3rem;
-
-	lb-video {
-		border-radius: 8px;
-		overflow: hidden;
-	}
-}
-
 .container {
 	border-radius: 8px;
 	background-color: var(--background, #1e1e1e);

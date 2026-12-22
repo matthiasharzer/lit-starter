@@ -1,4 +1,4 @@
-# lit-start
+# lit-starter
 
 A small project starter for developing web UIs using Lit Components and TypeScript
 

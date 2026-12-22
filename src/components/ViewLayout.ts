@@ -40,7 +40,6 @@ export class ViewLayout extends Component {
 	render() {
 		return html`
 			<div class="view" part="view">
-				${this.showBackButton ? html`<lb-back-button href="/"></lb-back-button>` : ''}
 				<slot name="header">
 					<h1>
 						<slot name="title"></slot>
