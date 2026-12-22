@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"declaration": true,
+		"experimentalDecorators": true,
+		"forceConsistentCasingInFileNames": true,
+		"lib": ["DOM", "ES2023"],
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"noEmit": true,
+		"resolveJsonModule": true,
+		"strict": true,
+		"target": "ES2023",
+		"useDefineForClassFields": false,
+		"allowImportingTsExtensions": true,
+		"skipLibCheck": true
+	},
+	"exclude": ["node_modules"],
+	"include": ["./src/**/*.ts"]
+}
